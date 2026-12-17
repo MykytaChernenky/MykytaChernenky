@@ -11,7 +11,7 @@ jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
-      - uses: NikitaChernenky/contribution-aurora@v1
+      - uses: MykytaChernenky/contribution-aurora@v1
         with:
           output: dist/aurora.svg
       - name: Publish to the output branch

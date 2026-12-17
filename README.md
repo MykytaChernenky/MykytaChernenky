@@ -45,20 +45,20 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://nikitachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
-      <b><a href="https://github.com/NikitaChernenky/regina-in-motion">regina-in-motion</a></b> · <a href="https://nikitachernenky.github.io/regina-in-motion/">open the map</a><br>
+      <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
+      <b><a href="https://github.com/MykytaChernenky/regina-in-motion">regina-in-motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a><br>
       <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nikitachernenky.github.io/window-frost/"><img src="img/window-frost.gif" alt="Frost spreading over a window, being wiped away and growing back"></a>
-      <b><a href="https://github.com/NikitaChernenky/window-frost">window-frost</a></b> · <a href="https://nikitachernenky.github.io/window-frost/">try it</a><br>
+      <a href="https://mykytachernenky.github.io/window-frost/"><img src="img/window-frost.gif" alt="Frost spreading over a window, being wiped away and growing back"></a>
+      <b><a href="https://github.com/MykytaChernenky/window-frost">window-frost</a></b> · <a href="https://mykytachernenky.github.io/window-frost/">try it</a><br>
       <sub>Frost that grows across a web page. Wipe it off and it creeps back.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nikitachernenky.github.io/open-now/"><img src="img/open-now.jpg" alt="A neon open sign on a brick wall"></a>
-      <b><a href="https://github.com/NikitaChernenky/open-now">open-now</a></b> · <a href="https://nikitachernenky.github.io/open-now/">try it</a><br>
+      <a href="https://mykytachernenky.github.io/open-now/"><img src="img/open-now.jpg" alt="A neon open sign on a brick wall"></a>
+      <b><a href="https://github.com/MykytaChernenky/open-now">open-now</a></b> · <a href="https://mykytachernenky.github.io/open-now/">try it</a><br>
       <sub>A live open or closed sign for shop websites. Handles late nights, holidays and time zones.</sub>
     </td>
   </tr>
@@ -97,9 +97,9 @@
 
 ## My year in northern lights
 
-<a href="https://github.com/NikitaChernenky/contribution-aurora"><img src="https://raw.githubusercontent.com/NikitaChernenky/NikitaChernenky/output/aurora.svg" alt="My GitHub contributions drawn as northern lights, one ray for each day" width="100%"></a>
+<a href="https://github.com/MykytaChernenky/contribution-aurora"><img src="https://raw.githubusercontent.com/MykytaChernenky/MykytaChernenky/output/aurora.svg" alt="My GitHub contributions drawn as northern lights, one ray for each day" width="100%"></a>
 
-<sub>One ray for each day, redrawn every morning. Put one on your own profile with <a href="https://github.com/NikitaChernenky/contribution-aurora">contribution-aurora</a>.</sub>
+<sub>One ray for each day, redrawn every morning. Put one on your own profile with <a href="https://github.com/MykytaChernenky/contribution-aurora">contribution-aurora</a>.</sub>
 
 ## How I work
 
