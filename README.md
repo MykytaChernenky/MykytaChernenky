@@ -40,6 +40,25 @@
   </tr>
 </table>
 
+## Open source
+
+<sub>Small, free tools anyone can use. No dependencies in either one.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nikitachernenky.github.io/window-frost/"><img src="img/window-frost.gif" alt="Frost spreading over a window, being wiped away and growing back"></a>
+      <b><a href="https://github.com/NikitaChernenky/window-frost">window-frost</a></b> · <a href="https://nikitachernenky.github.io/window-frost/">try it</a><br>
+      <sub>Frost that grows across a web page. Wipe it off and it creeps back.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nikitachernenky.github.io/open-now/"><img src="img/open-now.jpg" alt="A neon open sign on a brick wall"></a>
+      <b><a href="https://github.com/NikitaChernenky/open-now">open-now</a></b> · <a href="https://nikitachernenky.github.io/open-now/">try it</a><br>
+      <sub>A live open or closed sign for shop websites. Handles late nights, holidays and time zones.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Design concepts
 
 <sub>Homepages for made-up Saskatchewan businesses, built to show range. Click one to open the full page.</sub>
@@ -83,6 +102,6 @@ Prices are public: [northdot.ca/#pricing](https://northdot.ca/#pricing). Compari
 
 `TypeScript` `JavaScript` `Python` `HTML` `CSS` `Canvas` `SVG animation` `SQLite` `Telegram bots`
 
-<sub>Client and product code stays in private repositories, so most of my work here isn't public. Ask and I'll walk you through it.</sub>
+<sub>Client and product code stays in private repositories. Ask and I'll walk you through it.</sub>
 
 <p align="center"><sub>Made in Regina, Saskatchewan · 50.45° N, 104.61° W</sub></p>
