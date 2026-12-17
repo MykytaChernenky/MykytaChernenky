@@ -45,9 +45,9 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://nikitachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.gif" alt="Buses moving through downtown Regina on a 3D night map" width="100%"></a>
+      <a href="https://nikitachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.gif" alt="Buses driving through downtown Regina at night on a 3D map" width="100%"></a>
       <b><a href="https://github.com/NikitaChernenky/regina-in-motion">regina-in-motion</a></b> · <a href="https://nikitachernenky.github.io/regina-in-motion/">open the map</a><br>
-      <sub>Every Regina bus on a 3D map of the city. Tap a stop for the next bus, ride along with one, or play a whole day.</sub>
+      <sub>A bus app for Regina: a 3D map of every bus, next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
     </td>
   </tr>
   <tr>
