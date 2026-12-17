@@ -1,4 +1,4 @@
-   name: aurora
+name: aurora
 on:
   schedule:
     - cron: "17 9 * * *"
