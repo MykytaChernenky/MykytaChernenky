@@ -42,9 +42,14 @@
 
 ## Open source
 
-<sub>Small, free tools anyone can use. No dependencies in either one.</sub>
-
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://nikitachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.gif" alt="Buses moving through downtown Regina on a 3D night map" width="100%"></a>
+      <b><a href="https://github.com/NikitaChernenky/regina-in-motion">regina-in-motion</a></b> · <a href="https://nikitachernenky.github.io/regina-in-motion/">open the map</a><br>
+      <sub>Every Regina bus on a 3D map of the city. Tap a stop for the next bus, ride along with one, or play a whole day.</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://nikitachernenky.github.io/window-frost/"><img src="img/window-frost.gif" alt="Frost spreading over a window, being wiped away and growing back"></a>
@@ -90,6 +95,12 @@
   </tr>
 </table>
 
+## My year in northern lights
+
+<a href="https://github.com/NikitaChernenky/contribution-aurora"><img src="https://raw.githubusercontent.com/NikitaChernenky/NikitaChernenky/output/aurora.svg" alt="My GitHub contributions drawn as northern lights, one ray for each day" width="100%"></a>
+
+<sub>One ray for each day, redrawn every morning. Put one on your own profile with <a href="https://github.com/NikitaChernenky/contribution-aurora">contribution-aurora</a>.</sub>
+
 ## How I work
 
 1. **I mock your homepage first.** A real design, not a sales deck.
@@ -100,7 +111,7 @@ Prices are public: [northdot.ca/#pricing](https://northdot.ca/#pricing). Compari
 
 ## Tools
 
-`TypeScript` `JavaScript` `Python` `HTML` `CSS` `Canvas` `SVG animation` `SQLite` `Telegram bots`
+`TypeScript` `JavaScript` `Python` `HTML` `CSS` `Canvas` `SVG animation` `SQLite` `Telegram bots` `MapLibre` `GTFS` `GitHub Actions`
 
 <sub>Client and product code stays in private repositories. Ask and I'll walk you through it.</sub>
 
