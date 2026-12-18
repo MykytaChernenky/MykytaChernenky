@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-## Open source
+## Projects
 
 <table>
   <tr>
