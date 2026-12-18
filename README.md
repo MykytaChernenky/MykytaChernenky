@@ -27,15 +27,17 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://stakerhq.io"><img src="img/stakerhq.jpg" alt="StakerHQ homepage"></a>
-      <b><a href="https://stakerhq.io">StakerHQ</a></b> · web app and Telegram bot<br>
-      <sub>For betting groups that track stakes in a spreadsheet. Reads slips from photos, works out each person's share and keeps running balances, with a web dashboard for the numbers.</sub>
+    <td colspan="2" valign="top">
+      <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
+      <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a><br>
+      <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://northdot.ca/"><img src="img/northdot-site.jpg" alt="Northdot homepage with northern lights over a Saskatchewan skyline"></a>
-      <b><a href="https://northdot.ca/">Northdot</a></b> · studio site<br>
-      <sub>The northern lights, the skyline and the road are drawn live in code. No frameworks, and 98 out of 100 on Google's mobile speed test (December 2026).</sub>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://mykytachernenky.github.io/saskatoon-in-motion/"><img src="img/saskatoon-in-motion.jpg" alt="Downtown Saskatoon on a 3D map, with the Traffic Bridge and buses crossing the river" width="100%"></a>
+      <b><a href="https://mykytachernenky.github.io/saskatoon-in-motion/">Saskatoon in Motion</a></b> · <a href="https://mykytachernenky.github.io/saskatoon-in-motion/">open the map</a><br>
+      <sub>The same map for Saskatoon. The bridges, the weir and the Bessborough are drawn in 3D, and buses ride over the bridge decks.</sub>
     </td>
   </tr>
 </table>
@@ -43,13 +45,6 @@
 ## Projects
 
 <table>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
-      <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a><br>
-      <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://mykytachernenky.github.io/window-frost/"><img src="img/window-frost.gif" alt="Frost spreading over a window, being wiped away and growing back"></a>
@@ -60,6 +55,18 @@
       <a href="https://mykytachernenky.github.io/open-now/"><img src="img/open-now.jpg" alt="A neon open sign on a brick wall"></a>
       <b><a href="https://github.com/MykytaChernenky/open-now">open-now</a></b> · <a href="https://mykytachernenky.github.io/open-now/">try it</a><br>
       <sub>A live open or closed sign for shop websites. Handles late nights, holidays and time zones.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://northdot.ca/"><img src="img/northdot-site.jpg" alt="Northdot homepage with northern lights over a Saskatchewan skyline"></a>
+      <b><a href="https://northdot.ca/">Northdot</a></b> · studio site<br>
+      <sub>The northern lights, the skyline and the road are drawn live in code. No frameworks, and 98 out of 100 on Google's mobile speed test (December 2026).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://stakerhq.io"><img src="img/stakerhq.jpg" alt="StakerHQ homepage"></a>
+      <b><a href="https://stakerhq.io">StakerHQ</a></b> · web app and Telegram bot<br>
+      <sub>For betting groups that track stakes in a spreadsheet. Reads slips from photos, works out each person's share and keeps running balances, with a web dashboard for the numbers.</sub>
     </td>
   </tr>
 </table>
