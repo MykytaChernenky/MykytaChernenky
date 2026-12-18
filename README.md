@@ -46,7 +46,7 @@
   <tr>
     <td colspan="2" valign="top">
       <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
-      <b><a href="https://github.com/MykytaChernenky/regina-in-motion">regina-in-motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a><br>
+      <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a><br>
       <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
     </td>
   </tr>
