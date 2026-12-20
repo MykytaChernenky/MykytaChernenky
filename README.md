@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://northdot.ca/#contact"><img src="cta.svg" alt="Get a free homepage mock" width="300"></a>
+  <a href="https://northdot.ca/#contact"><img src="cta.svg" alt="Get a free homepage design" width="300"></a>
 </p>
 
 <p align="center">
@@ -29,14 +29,14 @@
   <tr>
     <td colspan="2" valign="top">
       <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
-      <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a><br>
+      <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a> · <a href="https://northdot.ca/work/regina-in-motion/">case study</a><br>
       <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <a href="https://mykytachernenky.github.io/saskatoon-in-motion/"><img src="img/saskatoon-in-motion.jpg" alt="Downtown Saskatoon on a 3D map, with the Traffic Bridge and buses crossing the river" width="100%"></a>
-      <b><a href="https://mykytachernenky.github.io/saskatoon-in-motion/">Saskatoon in Motion</a></b> · <a href="https://mykytachernenky.github.io/saskatoon-in-motion/">open the map</a><br>
+      <b><a href="https://mykytachernenky.github.io/saskatoon-in-motion/">Saskatoon in Motion</a></b> · <a href="https://mykytachernenky.github.io/saskatoon-in-motion/">open the map</a> · <a href="https://northdot.ca/work/saskatoon-in-motion/">case study</a><br>
       <sub>The same map for Saskatoon. The bridges, the weir and the Bessborough are drawn in 3D, and buses ride over the bridge decks.</sub>
     </td>
   </tr>
@@ -61,7 +61,7 @@
     <td width="50%" valign="top">
       <a href="https://northdot.ca/"><img src="img/northdot-site.jpg" alt="Northdot homepage with northern lights over a Saskatchewan skyline"></a>
       <b><a href="https://northdot.ca/">Northdot</a></b> · studio site<br>
-      <sub>The northern lights, the skyline and the road are drawn live in code. No frameworks, and 98 out of 100 on Google's mobile speed test (December 2026).</sub>
+      <sub>The northern lights, the skyline and the road are drawn live in code. No frameworks, and 90 or more out of 100 on Google's mobile speed test.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://stakerhq.io"><img src="img/stakerhq.jpg" alt="StakerHQ homepage"></a>
@@ -110,7 +110,7 @@
 
 ## How I work
 
-1. **I mock your homepage first.** A real design, not a sales deck.
+1. **I design your homepage first.** A real page, not a sales deck.
 2. **You steer.** I revise until it looks and sounds like you.
 3. **I build, launch and keep it running.** Your domain, your content, your logins.
 
@@ -120,6 +120,6 @@ Prices are public: [northdot.ca/#pricing](https://northdot.ca/#pricing). Compari
 
 `TypeScript` `JavaScript` `Python` `HTML` `CSS` `Canvas` `SVG animation` `SQLite` `Telegram bots` `MapLibre` `GTFS` `GitHub Actions`
 
-<sub>Client and product code stays in private repositories. Ask and I'll walk you through it.</sub>
+<sub>Product code stays in private repositories. Ask and I'll walk you through it.</sub>
 
 <p align="center"><sub>Made in Regina, Saskatchewan · 50.45° N, 104.61° W</sub></p>
