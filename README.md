@@ -100,6 +100,14 @@
       <sub>Calm and clinical, with a booking card and direct billing explained simply.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://northdot.ca/work/grid-road-auto/"><img src="img/grid-road-auto.jpg" alt="Concept homepage for an auto repair and tire shop"></a>
+      <b>Grid Road Auto &amp; Tire</b><br>
+      <sub>A highway sign of the next openings, posted prices with the tax worked out, and a helper for dashboard warning lights.</sub>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## My year in northern lights
