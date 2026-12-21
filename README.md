@@ -28,14 +28,14 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="Buses driving past Victoria Park in downtown Regina on a 3D map" width="100%"></a>
+      <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="A tour of Regina on a 3D map on a snowy December evening: the Legislative Building over frozen Wascana Lake, the Albert Memorial Bridge with its flags, Holy Rosary Cathedral, downtown by Victoria Park, then City Hall's decorated tree as the windows light up" width="100%"></a>
       <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a> · <a href="https://northdot.ca/work/regina-in-motion/">case study</a><br>
       <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://mykytachernenky.github.io/saskatoon-in-motion/"><img src="img/saskatoon-in-motion.jpg" alt="Downtown Saskatoon on a 3D map, with the Traffic Bridge and buses crossing the river" width="100%"></a>
+      <a href="https://mykytachernenky.github.io/saskatoon-in-motion/"><img src="img/saskatoon-in-motion.webp" alt="A tour of Saskatoon on a 3D map: a bus crossing the Broadway Bridge at a snowy dusk, then summer views of the Bessborough, Holy Trinity Cathedral's domes, the Traffic Bridge, the railway bridge and the weir, and the river at nightfall" width="100%"></a>
       <b><a href="https://mykytachernenky.github.io/saskatoon-in-motion/">Saskatoon in Motion</a></b> · <a href="https://mykytachernenky.github.io/saskatoon-in-motion/">open the map</a> · <a href="https://northdot.ca/work/saskatoon-in-motion/">case study</a><br>
       <sub>The same map for Saskatoon. The bridges, the weir and the Bessborough are drawn in 3D, and buses ride over the bridge decks.</sub>
     </td>
