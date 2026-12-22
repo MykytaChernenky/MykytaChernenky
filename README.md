@@ -52,8 +52,9 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <b><a href="https://northdot.ca/howler/">Outrun the Howl</a></b><br>
-      <sub>A browser game: a night ride from Regina to Saskatoon on a snowmobile, chased by a blizzard shaped like a wolf. Real-time 3D drawn directly in WebGL2 with no engine, music made on the fly, a daily run that is the same road for everyone, and a top 20.</sub>
+      <a href="https://northdot.ca/howler/"><img src="img/outrun-the-howl.webp" alt="The game in play: a snowmobile rides under the northern lights through downtown Regina, past Lumsden and Chamberlain, and into Prince Albert, with the storm wolf in the mirror." width="100%"></a><br>
+      <b><a href="https://northdot.ca/howler/">Outrun the Howl</a></b> · <a href="https://northdot.ca/howler/">play it</a><br>
+      <sub>A browser game: a night ride up Highway 11 on a snowmobile, from downtown Regina to Prince Albert and back, chased by a blizzard shaped like a wolf. The four main stops are built from real building outlines. Real-time 3D written directly in WebGL2 with no engine: moon shadows, bloom, and music made on the fly. A daily run that is the same road for everyone, and a top 20.</sub>
     </td>
   </tr>
 </table>
