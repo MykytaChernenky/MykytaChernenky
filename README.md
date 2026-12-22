@@ -50,6 +50,12 @@
       <sub>COVID-19, flu and RSV in Canada, read calmly: where things stand this week in each province and territory, in plain words, with the date and source of every figure. Information, not medical advice.</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b><a href="https://northdot.ca/howler/">Outrun the Howl</a></b><br>
+      <sub>A browser game: a night ride from Regina to Saskatoon on a snowmobile, chased by a blizzard shaped like a wolf. Real-time 3D drawn directly in WebGL2 with no engine, music made on the fly, a daily run that is the same road for everyone, and a top 20.</sub>
+    </td>
+  </tr>
 </table>
 
 <sub>These are independent projects. No City or agency runs or endorses them.</sub>
