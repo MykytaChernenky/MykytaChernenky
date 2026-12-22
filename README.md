@@ -30,17 +30,29 @@
     <td colspan="2" valign="top">
       <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="A tour of Regina on a 3D map on a snowy December evening: the Legislative Building over frozen Wascana Lake, the Albert Memorial Bridge with its flags, Holy Rosary Cathedral, downtown by Victoria Park, then City Hall's decorated tree as the windows light up" width="100%"></a>
       <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a> · <a href="https://northdot.ca/work/regina-in-motion/">case study</a><br>
-      <sub>Regina's city buses, live on a 3D map. Next arrivals, a trip planner with address search, saved stops and reminders. Works offline.</sub>
+      <sub>Regina's buses on a 3D map, with both downtown and the university modelled from photos. Next buses at any stop, a trip planner with address search, saved stops, reminders and storm notices. Works offline. Built on the City's public timetable data; buses that are reporting a position are shown as a demonstration, not an official feed.</sub>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <a href="https://mykytachernenky.github.io/saskatoon-in-motion/"><img src="img/saskatoon-in-motion.webp" alt="A tour of Saskatoon on a 3D map: a bus crossing the Broadway Bridge at a snowy dusk, then summer views of the Bessborough, Holy Trinity Cathedral's domes, the Traffic Bridge, the railway bridge and the weir, and the river at nightfall" width="100%"></a>
       <b><a href="https://mykytachernenky.github.io/saskatoon-in-motion/">Saskatoon in Motion</a></b> · <a href="https://mykytachernenky.github.io/saskatoon-in-motion/">open the map</a> · <a href="https://northdot.ca/work/saskatoon-in-motion/">case study</a><br>
-      <sub>The same map for Saskatoon. The bridges, the weir and the Bessborough are drawn in 3D, and buses ride over the bridge decks.</sub>
+      <sub>The same app for Saskatoon. The bridges, the weir, downtown and the university are drawn in 3D, buses ride over the bridge decks, and walking directions cross the river at the bridges.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://northdot.ca/windrow/">Windrow</a></b><br>
+      <sub>Weather along Highway 11 between Regina and Saskatoon, kilometre by kilometre: Environment and Climate Change Canada's alerts on the road, the wind across it, and the calmer hours to leave. Weather only; road conditions stay with the Highway Hotline.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://northdot.ca/shelterbelt/">Shelterbelt</a></b><br>
+      <sub>COVID-19, flu and RSV in Canada, read calmly: where things stand this week in each province and territory, in plain words, with the date and source of every figure. Information, not medical advice.</sub>
     </td>
   </tr>
 </table>
+
+<sub>These are independent projects. No City or agency runs or endorses them.</sub>
 
 ## Projects
 
