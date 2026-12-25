@@ -2,7 +2,7 @@
   <a href="https://northdot.ca/"><img src="banner.svg" alt="Northdot: web design and software for Saskatchewan businesses. Regina, Saskatchewan." width="100%"></a>
 </p>
 
-<h3 align="center">Hi, I'm Mykyta. I design and build websites and software for local businesses.</h3>
+<h3 align="center">Hi, I'm Mykyta. I build real-time 3D, maps and websites that run in any browser.</h3>
 
 <p align="center">
   I run <a href="https://northdot.ca/"><b>Northdot</b></a>, a software studio in Regina, Saskatchewan.<br>
@@ -28,6 +28,13 @@
 <table>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://northdot.ca/howler/"><img src="img/outrun-the-howl.webp" alt="The game in play: a snowmobile rides under the northern lights through downtown Regina, past Lumsden and Chamberlain, and into Prince Albert, with the storm wolf in the mirror." width="100%"></a><br>
+      <b><a href="https://northdot.ca/howler/">Outrun the Howl</a></b> · <a href="https://northdot.ca/howler/">play it</a> · <a href="https://northdot.ca/work/outrun-the-howl/">how it's built</a><br>
+      <sub>A 3D game in the browser: a snowmobile ride up Highway 11 from downtown Regina to Prince Albert and back, chased by a blizzard shaped like a wolf. My own WebGL2 renderer with no engine and no libraries, real city blocks, and every sound made in code. The code is 182 KB to download.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://mykytachernenky.github.io/regina-in-motion/"><img src="img/regina-in-motion.webp" alt="A tour of Regina on a 3D map on a snowy December evening: the Legislative Building over frozen Wascana Lake, the Albert Memorial Bridge with its flags, Holy Rosary Cathedral, downtown by Victoria Park, then City Hall's decorated tree as the windows light up" width="100%"></a>
       <b><a href="https://mykytachernenky.github.io/regina-in-motion/">Regina in Motion</a></b> · <a href="https://mykytachernenky.github.io/regina-in-motion/">open the map</a> · <a href="https://northdot.ca/work/regina-in-motion/">case study</a><br>
       <sub>Regina's buses on a 3D map, with both downtown and the university modelled from photos. Next buses at any stop, a trip planner with address search, saved stops, reminders and storm notices. Works offline. Built on the City's public timetable data; buses that are reporting a position are shown as a demonstration, not an official feed.</sub>
@@ -50,18 +57,21 @@
       <sub>COVID-19, flu and RSV in Canada, read calmly: where things stand this week in each province and territory, in plain words, with the date and source of every figure. Information, not medical advice.</sub>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://northdot.ca/howler/"><img src="img/outrun-the-howl.webp" alt="The game in play: a snowmobile rides under the northern lights through downtown Regina, past Lumsden and Chamberlain, and into Prince Albert, with the storm wolf in the mirror." width="100%"></a><br>
-      <b><a href="https://northdot.ca/howler/">Outrun the Howl</a></b> · <a href="https://northdot.ca/howler/">play it</a><br>
-      <sub>A browser game: a night ride up Highway 11 on a snowmobile, from downtown Regina to Prince Albert and back, chased by a blizzard shaped like a wolf. The four main stops are built from real building outlines. Real-time 3D written directly in WebGL2 with no engine: moon shadows, bloom, and music made on the fly. A daily run that is the same road for everyone, and a top 20.</sub>
-    </td>
-  </tr>
 </table>
 
 <sub>These are independent projects. No City or agency runs or endorses them.</sub>
 
-## Projects
+## What's under the hood
+
+- **Graphics.** A WebGL2 renderer written from scratch: high dynamic range with 4x multisampling, moon shadows, bloom, a second camera for the mirror, and northern lights traced in a shader. It lowers its own detail when a phone can't keep up.
+- **Maps.** Regina's 99,700 buildings in 142 tiles, with heights from Canada's 1-metre laser scan. A phone downloads only the ones it looks at.
+- **Algorithms.** A transit planner (RAPTOR) that runs on the rider's own phone. The City's timetable, about 190,000 lines, packs into a 65 KB download and works offline.
+- **Servers.** A Cloudflare Worker with a D1 database runs the game's leaderboard. It shares the game's rules file, so it can refuse scores the game could never produce.
+- **Testing.** The game's rules run without a screen, so robot riders play it before every release: 516 checks.
+
+Case studies: [Outrun the Howl](https://northdot.ca/work/outrun-the-howl/), [Regina in Motion](https://northdot.ca/work/regina-in-motion/), [Saskatoon in Motion](https://northdot.ca/work/saskatoon-in-motion/).
+
+## Open source and products
 
 <table>
   <tr>
@@ -125,7 +135,11 @@
       <b>Grid Road Auto &amp; Tire</b><br>
       <sub>A highway sign of the next openings, posted prices with the tax worked out, and a helper for dashboard warning lights.</sub>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://northdot.ca/#contact"><img src="img/your-business.svg" alt="An empty browser window with a plus sign: your business"></a>
+      <b>Your business</b><br>
+      <sub>I design your homepage first, and you see it before you pay anything.</sub>
+    </td>
   </tr>
 </table>
 
@@ -145,8 +159,8 @@ Prices are public: [northdot.ca/#pricing](https://northdot.ca/#pricing). Compari
 
 ## Tools
 
-`TypeScript` `JavaScript` `Python` `HTML` `CSS` `Canvas` `SVG animation` `SQLite` `Telegram bots` `MapLibre` `GTFS` `GitHub Actions`
+`TypeScript` `JavaScript` `Python` `WebGL2` `GLSL` `Web Audio` `HTML` `CSS` `Canvas` `SVG animation` `SQLite` `Telegram bots` `MapLibre` `GTFS` `Cloudflare Workers` `GitHub Actions`
 
-<sub>Product code stays in private repositories. Ask and I'll walk you through it.</sub>
+<sub>Product code stays in private repositories. Hiring, or curious how something works? Email <a href="mailto:hello@northdot.ca">hello@northdot.ca</a> and I'll walk you through the code.</sub>
 
 <p align="center"><sub>Made in Regina, Saskatchewan · 50.45° N, 104.61° W</sub></p>
