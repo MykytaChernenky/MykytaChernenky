@@ -61,15 +61,27 @@
 
 <sub>These are independent projects. No City or agency runs or endorses them.</sub>
 
+## Client work
+
+<table>
+  <tr>
+    <td valign="top">
+      <a href="https://vovas-auto-sales.mykytachernenky.workers.dev/"><img src="img/vovas-auto-sales.jpg" alt="The top of the Vova's Auto Sales website: a black sports car with its headlights up, parked on Scarth Street in Regina at dusk, under the words Used rides for the Living Skies" width="100%"></a><br>
+      <b><a href="https://vovas-auto-sales.mykytachernenky.workers.dev/">Vova's Auto Sales</a></b> · <a href="https://vovas-auto-sales.mykytachernenky.workers.dev/">open the site</a> · <a href="https://northdot.ca/work/vovas-auto-sales/">case study</a><br>
+      <sub>A used car lot on Reynold Street in Regina. Every vehicle is online with photos, a payment estimate and a chat that reaches the owner. He runs it himself from a dashboard: he adds a vehicle from his phone, marks it sold and answers a chat. The car at the top is drawn in 3D on Scarth Street at dusk, and it rolls when you scroll. Shown with sample vehicles until his own are listed.</sub>
+    </td>
+  </tr>
+</table>
+
 ## What's under the hood
 
 - **Graphics.** A WebGL2 renderer written from scratch: high dynamic range with 4x multisampling, moon shadows, bloom, a second camera for the mirror, and northern lights traced in a shader. It lowers its own detail when a phone can't keep up.
 - **Maps.** Regina's 99,700 buildings in 142 tiles, with heights from Canada's 1-metre laser scan. A phone downloads only the ones it looks at.
 - **Algorithms.** A transit planner (RAPTOR) that runs on the rider's own phone. The City's timetable, about 190,000 lines, packs into a 65 KB download and works offline.
-- **Servers.** A Cloudflare Worker with a D1 database runs the game's leaderboard. It shares the game's rules file, so it can refuse scores the game could never produce.
+- **Servers.** A Cloudflare Worker with a D1 database runs the game's leaderboard. It shares the game's rules file, so it can refuse scores the game could never produce. Another runs a whole car lot: the listings, the photos, the chat and the owner's sign-in.
 - **Testing.** The game's rules run without a screen, so robot riders play it before every release: 516 checks.
 
-Case studies: [Outrun the Howl](https://northdot.ca/work/outrun-the-howl/), [Regina in Motion](https://northdot.ca/work/regina-in-motion/), [Saskatoon in Motion](https://northdot.ca/work/saskatoon-in-motion/).
+Case studies: [Outrun the Howl](https://northdot.ca/work/outrun-the-howl/), [Regina in Motion](https://northdot.ca/work/regina-in-motion/), [Saskatoon in Motion](https://northdot.ca/work/saskatoon-in-motion/), [Vova's Auto Sales](https://northdot.ca/work/vovas-auto-sales/).
 
 ## Open source and products
 
